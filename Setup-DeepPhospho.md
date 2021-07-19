@@ -1,9 +1,16 @@
-* Content
-
-
 # <span id="setup">Setup DeepPhospho</span>
 
-## <span id="Basic steps">Basic steps</span>
+## Content
+
+* [Basic steps (these steps are necessary to run DeepPhospho)](#basic_steps)
+  * [Get DeepPhospho](#get)
+  * [Python enviroment](#python_env)
+* [Optional steps (these steps will make the use experience better)](#optional_steps)
+  * [Download pre-trained model parameters](#down_pretain)
+  * [Use GPU](#use_gpu)
+* [Use DeepPhospho desktop with graphical interface](#use_gi)
+
+## <span id="basic_steps">Basic steps</span>
 
 ### <span id="get">Get DeepPhospho</span>
 
@@ -16,7 +23,7 @@
   https://github.com/weizhenFrank/DeepPhospho
   ```
 
-* We also provided a zip file in [release page](https://github.com/weizhenFrank/DeepPhospho). This file packaged not only DeepPhospho source code, but also a python enviroment which contains all required packages for DeepPhospho. But what should be noticed is this file will be very large compared to source code only, since pytorch and its dependencies take much space
+* We also provided a zip file in [release page](https://github.com/weizhenFrank/DeepPhospho/releases). This file packed not only DeepPhospho source code, but also a python enviroment which contains all required packages for DeepPhospho. But what should be noticed is this file will be very large compared to source code only, since pytorch and its dependencies take much space
 
 ### <span id="python_env">Setup python environment</span>
 
@@ -31,7 +38,7 @@
   conda env create -f DeepPhospho_ENV.yaml -n deep_phospho
   ```
 
-## <span id="Optional steps">Optional steps</span>
+## <span id="optional_steps">Optional steps</span>
 
 ### <span id="down_pretain">Download pre-trained model parameters</span>
 
@@ -50,18 +57,30 @@
   ```
   DeepPhospho
   |---- PretrainParams
-  	|---- IonModel
-  		|---- best_model.pth
-  	|---- RTModel
-  		|---- 4.pth
-  		|---- 5.pth
-  		|---- 6.pth
-  		|---- 7.pth
-  		|---- 8.pth
+     |---- IonModel
+        |---- best_model.pth
+     |---- RTModel
+        |---- 4.pth
+        |---- 5.pth
+        |---- 6.pth
+        |---- 7.pth
+        |---- 8.pth
   ```
 
 ### <span id="use_gpu">Use GPU</span>
 
 * DeepPhospho can be runned with GPU or with only CPU
 * To use GPU, please confirm the information of your device and install suitable drive ([CUDA](https://developer.nvidia.com/cuda-downloads) (10.1 is recommended if you would like to use the conda enviroment provided in this repository) and [cuDNN](https://developer.nvidia.com/cudnn))
+
+## <span id="use_gi">Use DeepPhospho desktop with graphical interface</span>
+
+* If you have downloaded the zip file from [release page](https://github.com/weizhenFrank/DeepPhospho/releases), there will be a file named `Launch_DeepPhospho_Desktop.cmd`, double click this file will launch the DeepPhospho desktop
+
+* If DeepPhospho is downloaded in the [GitHub main page](https://github.com/weizhenFrank/DeepPhospho) (https://github.com/weizhenFrank/DeepPhospho) or via git clone, a python enviroment is needed. Please follow the previous section [Setup python environment](#python_env) to prepare a required runtime enviroment, and use `desktop_app.py` as the entry
+
+  ```
+  python desktop_app.py
+  ```
+
+
 
